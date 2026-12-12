@@ -1,0 +1,1 @@
+A fluffy virtual pet that watches your pointer, pounces, plays and becomes your best friend.

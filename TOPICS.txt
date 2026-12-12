@@ -1,0 +1,7 @@
+casual
+nurturing
+simulation
+virtual-pet
+browser-game
+html5-canvas
+javascript
