@@ -8,8 +8,29 @@ A fluffy virtual pet that watches your pointer, pounces, plays and becomes your 
 
 **Play it:** https://fluffball-friend.vercel.app
 
-
 ![fluffball-friend Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
+        UI["render.js, fx.js"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["begin, layer, paintRoom, mem"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["React"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Features
 
