@@ -8,6 +8,9 @@ A fluffy virtual pet that watches your pointer, pounces, plays and becomes your 
 
 **Play it:** https://fluffball-friend.vercel.app
 
+
+![fluffball-friend Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Living pet** — a big-eyed creature with idle breathing,
